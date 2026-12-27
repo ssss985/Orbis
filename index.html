@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="环世界奥尔比斯原创中世纪西幻世界观网站，包含世界设定、场景地图、角色立绘与三视图、角色声音、图腾和宣传片。">
+  <title>环世界 · 奥尔比斯｜中世纪西幻世界观概念站</title>
+  <link rel="icon" href="assets/world/logo.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#world">跳到主要内容</a>
+<div id="cursorAura" class="cursor-aura" aria-hidden="true"></div>
+<div id="particleLayer" aria-hidden="true"></div>
+<div class="ambient-gold-edge" id="ambientGold" aria-hidden="true"></div>
+<div class="subpage-backdrop" id="subpageBackdrop" aria-hidden="true"></div>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="#top" aria-label="返回环世界首页">
+      <img class="brand-logo" src="assets/world/logo.jpg" alt="环世界纹章">
+      <span class="brand-name">环世界<small class="brand-sub">奥尔比斯大陆志</small></span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="网站主导航">
+      <ul class="nav-list">
+        <li><a href="#world">世界架构</a></li>
+        <li><a href="#scenes">场景设计</a></li>
+        <li><a href="#characters">角色设计</a></li>
+        <li><a href="#totems">图腾纹样</a></li>
+        <li><a href="#video">宣传视频</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="tool-btn" id="openSettingsBtn" type="button" aria-label="打开界面设置">✦ 界面设置</button>
+      <button class="tool-btn menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">目录</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="hero-ornate-frame" aria-hidden="true"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">低魔剑与魔法 · 原创概念设计</div>
+    <img class="hero-title-art" src="assets/world/hero-title.png" alt="环世界金色圆环标题图案">
+    <h1 class="hero-cn-title">环世界 · 奥尔比斯</h1>
+    <p class="hero-subtitle">寰宇轮转不息 · 环脉与环蚀同源共生</p>
+    <p class="hero-lead">在一枚由同心圆环层层咬合的大陆上，精灵守望古林，矮人锻打山腹，人类筑城贸易；而世界中心的虚空环，正把力量、旧债与欲望一同拖入裂隙。</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#world">✦ 开启世界卷轴</a>
+      <a class="btn" href="#video">▶ 观看宣传片</a>
+      <a class="btn" href="#characters">人物关系与角色</a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">向下探索</div>
+</section>
+
+<main>
+  <!-- 世界架构 -->
+  <div class="section-anchor" id="world">
+  <div class="section-banner" id="bannerWorld" style="background-image:url('assets/world/banner.jpg');">
+    <div class="banner-inner">
+      <span class="banner-num">卷一 · 世界观总纲</span>
+      <h2 class="banner-title">世界架构</h2>
+      <p class="banner-desc">力量本身无善恶，失控的执念才是沉沦之源</p>
+    </div>
+  </div>
+  <section class="site-section" aria-label="世界架构">
+    <div class="world-grid">
+      <div class="ornate-panel world-summary">
+        <p class="eyebrow-label">世界概览 · 奥尔比斯</p>
+        <h3>一枚旋转的同心大陆</h3>
+        <p>奥尔比斯不是一个平面星球，而是由多重同心环状大陆叠合而成的封闭世界。中心是吞噬规则的虚空环，向外依次展开精灵王庭、矮人山脉、人类平原与荒原，最外圈是终年风暴的环形海洋。</p>
+        <p>维系世界的环脉能量贯穿大地、海渊、星轨与云气。各族依靠环脉建造城邦、锻造武器、施展魔法，也在过度索取与权力争斗中不断唤醒环蚀——一种像锈蚀般污染土地、肉体与心智的异变力量。</p>
+        <div class="world-keywords">
+          <span>低魔剑与魔法</span><span>环脉共振</span><span>环蚀腐化</span><span>同心循环</span><span>中世纪冷兵器</span><span>油画厚涂</span>
+        </div>
+        <div class="world-stats">
+          <div class="stat-box"><strong>同心环带</strong><small>由内向外的文明梯度</small></div>
+          <div class="stat-box"><strong>四大支系</strong><small>穹星 · 大地 · 云空 · 渊海</small></div>
+          <div class="stat-box"><strong>多方盟约</strong><small>秩序联盟与荒原对抗</small></div>
+        </div>
+      </div>
+      <figure class="ornate-panel kv-card lightbox-item" data-title="概念世界主视觉kv" data-desc="画面表现环脉裂隙、天穹异象与大陆深处涌动的环蚀能量，集中体现低魔剑与魔法的厚重史诗气质。" data-keywords="概念世界主视觉kv / 虚空环 / 环脉裂隙 / 低魔奇幻 / 厚涂油画" data-behind="主视觉以核心符号‘环’为构图中心，将宗教穹顶式的光感与地质裂隙结合，保持大地色系和低饱和紫灰环蚀光，统一全站油画厚涂美术方向。">
+        <img src="assets/world/kv.jpg" alt="概念世界主视觉kv：虚空环与环脉异象">
+        <figcaption><span>概念世界主视觉kv · 环脉与裂隙</span><span class="zoom-hint">点击放大查看</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="part-heading"><h3><span class="flourish">❦ </span>世界六维设定与政治信仰<span class="flourish"> ❦</span></h3></div>
+    <p class="section-lead">按地理、生物、魔法、科技、文化、形而上的逻辑展开，并补充影响角色关系的政治格局、宗教神话与核心冲突。点击条目标题展开阅读。</p>
+    <div class="detail-list">
+      
+<details open><summary>地理</summary><div class="detail-body">
+  <p>奥尔比斯是“<strong>同心环大陆套环、内圈传外圈环脉</strong>”的完整闭合世界。海洋环绕大陆最外圈，海水沿大陆边缘瀑布向下方深渊倾泻，又被深渊底部的环脉虹吸回天空，形成永不停息的“天水循环”；海面上终年风暴，唯独几条古老航道维持文明往来。</p>
+  <p><strong>六大主区域：</strong>内环的精灵四领与古林、人类诸邦平原、环脊山脉矮人地下城、云海高地、外环赭土荒原，以及中心禁区虚空环。</p>
+  <p><strong>特殊地理现象：</strong>虚空环外围终年笼罩灰紫色环蚀雾；地脉节点附近长出发光的环脉晶簇；古林圣树根系与地脉相连；世界边缘的风暴洋被称为“坠星之渊”。</p>
+</div></details>
+<details><summary>生物</summary><div class="detail-body">
+  <p>智慧种族以<strong>精灵、矮人、人类、蚀化部族</strong>为主。精灵按地域分穹星、大地、云空、渊海四大支系，因地理与环脉环境差异形成不同体貌、魔法倾向与社会制度。</p>
+  <p><strong>古林与奇幻生物：</strong>树人由古林意志驱动，守护森林与长老根系，环蚀污染土壤会让其陷入狂乱；食人树是被环蚀扭曲的掠食植物，以藤蔓诱捕猎物；月纱水母在深海成群迁徙，随环脉潮汐发光，是渊海精灵观察海底异变的重要征兆。</p>
+  <p><strong>巨兽与上古遗留：</strong>巨龙在远古大战后近乎绝迹，残存的巨龙骸骨成为荒原部落的圣骸或建筑骨架；山地矿洞中还栖息着岩甲石怪、穴居巨虫与受环蚀影响的畸变兽。</p>
+</div></details>
+<details><summary>魔法</summary><div class="detail-body">
+  <p>魔法不是凭空变出的超能力，而是<strong>对环脉能量的感知、共鸣与导引</strong>。主要支系分为地脉、海渊、星轨、云气四大自然脉络，以及从地脉金属与矿物中延伸出的符文锻造魔法。</p>
+  <p><strong>使用方式：</strong>精灵以血脉共鸣、星象法杖、歌唱与自然仪式导引环脉；矮人不擅长血脉施法，却能用精密几何符文把环脉锁进甲胄、武器与城门；人类神官和学者通过祷文、法器与星象观测借用环脉，普通骑士主要依赖附魔武器。</p>
+  <p><strong>代价与边界：</strong>施法消耗体力、专注力与法器媒介，过度抽取地脉会造成土地枯竭或节点失衡。环蚀魔法直接借用力场裂隙的腐蚀力量，威力增长快，却会持续异化施术者的身体与欲望。</p>
+</div></details>
+<details><summary>科技</summary><div class="detail-body">
+  <p>整体科技对标<strong>中世纪晚期铁器与冷兵器文明</strong>（约十三至十四世纪水平），没有蒸汽机与电力工业，军备以钢铁冷兵器、弓弩、攻城锤、投石机与要塞机械为主。</p>
+  <p><strong>锻造与工程：</strong>人类掌握成熟的炼铁、炼钢、锁子甲铆接与城堡石砌技术；矮人以高炉、地热锻炉、水力锤、精密铆接和符文热处理闻名，可打造远超人类工坊的复合铠甲。</p>
+  <p><strong>日常技术：</strong>农业依赖水车、风车与畜力耕作；航海使用多桅帆船和星盘导航；医药以草药学、缝合与炼金药剂为主。环脉晶簇主要充当法器媒介、照明与高端锻造催化剂，并未发展出现代工业流水线。</p>
+</div></details>
+<details><summary>文化</summary><div class="detail-body">
+  <p><strong>社会与价值：</strong>精灵重血脉、盟约与古老传统；矮人重契约、工艺荣誉与氏族信用，违约被视为比战败更重的耻辱；人类王国与城邦重土地、贸易、家族继承与骑士誓约；荒原部族在匮乏环境中崇尚生存实力与强者威望。</p>
+  <p><strong>建筑与审美：</strong>穹星精灵善用尖拱、白灰石与星象圆顶；大地精灵使用木构平台与藤蔓覆盖的共生建筑；矮人偏爱厚重石拱、巨柱与几何铭文；人类城市保留石墙、集市、行会大厅与教堂钟楼。</p>
+  <p><strong>习俗与节令：</strong>精灵在星轨交汇日举行共荣盟誓，矮人于炉火季签订新矿约，人类在春耕与秋收时举行市集与比武，云空部族随季风云群迁徙并举办风旗节。</p>
+</div></details>
+<details><summary>政治格局</summary><div class="detail-body">
+  <p>大陆没有统一的帝国，而是由多套政治体互相牵制：<strong>精灵四大王庭</strong>维持古老的分权共治与“四大精灵共主”推举制，共同缔结精灵共荣盟约；<strong>矮人山地王国</strong>由王与氏族议会共同掌权，铁誓等名门氏族拥有巨大话语权；<strong>人类诸邦</strong>包括王国、边境伯爵领与自由城邦，利益分歧明显，对外扩张和边防压力并存。</p>
+  <p><strong>跨族联防：</strong>面对环蚀扩散与虚空环活动加剧，莱瑟瑞尔推动建立“环蚀警戒联盟”，联合四系精灵、矮人锻造城邦与人类边境势力。联盟不是牢不可破的理想国：矿产分配、信仰分歧与历史旧怨仍在削弱共同防线。</p>
+</div></details>
+<details><summary>宗教神话</summary><div class="detail-body">
+  <p>主神为<strong>创世与秩序之神尤尼卡</strong>，信仰认为世界如一枚旋转的圆环，秩序维持万物运行，而欲望使圆环偏离正轨。尤尼卡之下有<strong>十二安努（次神）</strong>分管自然与人间领域，神祇从不直接现身人间，只通过神谕、梦境、圣树异动或环脉异象显现意志。</p>
+  <p><strong>十二安努神职：</strong>凯卢斯（天穹星轨）、忒卢斯（大地地脉）、埃瑟（天风云气）、玛瑞乌斯（海洋潮汐）、奥瑞恩（太阳与丰收）、卢娜（月亮与梦境）、瓦尔基（战争与勇气）、福吉（锻造与火焰）、文图斯（贸易与远行）、弥涅（智慧、文字与律法）、莫罗斯（死亡与轮回）、维娅（生命、繁衍与治愈）。</p>
+  <p><strong>信仰分歧：</strong>精灵侧重凯卢斯、忒卢斯与尤尼卡秩序；矮人尊崇福吉与锻造契约；人类教会传播尤尼卡秩序观；蚀化部族中一部分人把虚空环视为“欲望的真实本相”，但虚空环本身并无意志、也不是神。</p>
+</div></details>
+<details><summary>核心冲突</summary><div class="detail-body">
+  <p>1. <strong>秩序与欲望的冲突：</strong>环脉能量本身不分善恶，失衡源于掠夺、独占和失控的野心。旧秩序保护既得利益者，埃瑟恩试图用暴力撕碎秩序，却释放出更可怕的环蚀。</p>
+  <p>2. <strong>资源与生存的冲突：</strong>地脉节点、圣树水源与符文矿产有限，精灵、矮人与人类围绕矿脉边界反复争执，荒原部族则为水源和食物迁徙掠夺。</p>
+  <p>3. <strong>信任与旧债的冲突：</strong>伽伦德与布罗林因矿脉契约产生隔阂，人类诸邦彼此猜忌，矮人氏族不愿为外来战争倾尽家底。</p>
+  <p>4. <strong>救赎与异化的冲突：</strong>埃瑟恩与莱瑟瑞尔曾是同窗，如今一个拼命修补旧环，一个试图撕开新口；腐化是否还能逆转，是整个世界最锋利的疑问。</p>
+</div></details>
+<details><summary>形而上</summary><div class="detail-body">
+  <p><strong>时间观：</strong>奥尔比斯的时间不是绝对直线，而像圆环一样循环往复。纪元兴衰、王朝更替与环脉涨落遵循大轮回，但每一次轮回里个体的选择都会留下无法完全抹除的伤痕。</p>
+  <p><strong>灵魂与记忆：</strong>生命死后灵魂回归环脉长河，记忆在极偶然的情况下会化作“环脉回声”残存于古老遗物或特定地脉节点。忘却并非真正的消失，只是沉入循环深处。</p>
+  <p><strong>终极命题：</strong>力量本身无善恶，真正腐蚀世界的是不受约束的欲望与拒绝承担的代价。世界的古老箴言被译为中文即是——<strong>“寰宇轮转，贪欲腐化。”</strong></p>
+</div></details>
+
+    </div>
+  </section>
+  </div>
+
+  <!-- 场景设计 -->
+  <div class="section-anchor" id="scenes">
+  <div class="section-banner" id="bannerScenes" style="background-image:url('assets/scenes/banner.jpg');">
+    <div class="banner-inner">
+      <span class="banner-num">卷二 · 疆域与遗迹</span>
+      <h2 class="banner-title">场景设计</h2>
+      <p class="banner-desc">从外环风暴洋到中心虚空环，文明递减，侵蚀递增</p>
+    </div>
+  </div>
+  <section class="site-section" aria-label="场景设计">
+    <div class="ornate-panel map-block">
+      <div class="map-header">
+        <h4>奥尔比斯同心大陆地图</h4>
+        <span>点击金色编号地标，直接跳转到对应场景设计图</span>
+      </div>
+      <div class="map-wrap">
+        <img src="assets/scenes/map.jpg" alt="奥尔比斯中世纪奇幻手绘世界地图">
+        <a href="#scene-1" class="map-pin" style="left:85.0%;top:56.0%;" data-label="1 · 阿迪图姆巨林圣城" aria-label="1 · 阿迪图姆巨林圣城">1</a>
+<a href="#scene-2" class="map-pin" style="left:77.0%;top:20.0%;" data-label="2 · 卢克斯崖壁圣城" aria-label="2 · 卢克斯崖壁圣城">2</a>
+<a href="#scene-3" class="map-pin" style="left:50.5%;top:82.0%;" data-label="3 · 奥图斯人类王城" aria-label="3 · 奥图斯人类王城">3</a>
+<a href="#scene-4" class="map-pin" style="left:45.5%;top:77.0%;" data-label="4 · 奥图斯山河城邦" aria-label="4 · 奥图斯山河城邦">4</a>
+<a href="#scene-5" class="map-pin" style="left:23.0%;top:23.0%;" data-label="5 · 凯尔杜尔地下王城" aria-label="5 · 凯尔杜尔地下王城">5</a>
+<a href="#scene-6" class="map-pin" style="left:18.5%;top:30.5%;" data-label="6 · 凯尔杜尔熔核圣殿" aria-label="6 · 凯尔杜尔熔核圣殿">6</a>
+<a href="#scene-7" class="map-pin" style="left:61.0%;top:33.0%;" data-label="7 · 沃罗恩荒原巨骸聚落" aria-label="7 · 沃罗恩荒原巨骸聚落">7</a>
+<a href="#scene-8" class="map-pin" style="left:35.5%;top:36.5%;" data-label="8 · 赭土荒原" aria-label="8 · 赭土荒原">8</a>
+<a href="#scene-9" class="map-pin" style="left:50.0%;top:47.5%;" data-label="9 · 虚空环世界涡心" aria-label="9 · 虚空环世界涡心">9</a>
+      </div>
+      <div class="map-legend" aria-label="地图地标名称">
+        <a href="#scene-1" class="map-legend-link">1 · 阿迪图姆</a>
+<a href="#scene-2" class="map-legend-link">2 · 卢克斯</a>
+<a href="#scene-3" class="map-legend-link">3 · 奥图斯</a>
+<a href="#scene-4" class="map-legend-link">4 · 奥图斯</a>
+<a href="#scene-5" class="map-legend-link">5 · 凯尔杜尔</a>
+<a href="#scene-6" class="map-legend-link">6 · 凯尔杜尔</a>
+<a href="#scene-7" class="map-legend-link">7 · 沃罗恩</a>
+<a href="#scene-8" class="map-legend-link">8 · 赭土荒原</a>
+<a href="#scene-9" class="map-legend-link">9 · 虚空环</a>
+      </div>
+    </div>
+
+    <div class="part-heading"><h3>九域场景图廊</h3></div>
+    <div class="filter-bar" role="group" aria-label="按势力筛选场景">
+      <button type="button" class="filter-btn active" data-filter="all">全部场景</button>
+      <button type="button" class="filter-btn" data-filter="elf">精灵领地</button>
+      <button type="button" class="filter-btn" data-filter="human">人类诸邦</button>
+      <button type="button" class="filter-btn" data-filter="dwarf">矮人城邦</button>
+      <button type="button" class="filter-btn" data-filter="waste">荒原与蚀化</button>
+      <button type="button" class="filter-btn" data-filter="void">中心禁区</button>
+    </div>
+    <div class="grid-3">
+      <figure class="card landscape scene-card lightbox-item" id="scene-1" data-cat="elf" data-desc="位于精灵古林深处的大地精灵圣城，巨大乔木、藤蔓与木结构平台沿山势层层展开，建筑不削平山体，而是与森林共生。古林长老与大地精灵在此共同维系地脉生机。" data-keywords="阿迪图姆 / 巨林圣城 / 大地精灵 / 古林共生 / 油画厚涂" data-behind="从“大地精灵古林与圣树”的设定词出发，先整理巨木尺度、平台聚落与林地光源参考，再用图像模型生成多版构图，最后统一树干块面与暖色林光，保留油画厚涂笔触。">
+  <div class="card-img-wrap"><span class="scene-index-badge">场景 01</span><img class="card-img" src="assets/scenes/scene-1.jpg" alt="阿迪图姆 · 巨林圣城"></div>
+  <figcaption><span>阿迪图姆 · 巨林圣城</span><small>精灵领地｜古木、根系与共生圣城</small></figcaption>
+</figure>
+<figure class="card landscape scene-card lightbox-item" id="scene-2" data-cat="elf" data-desc="建在陡峭崖壁与飞瀑之间的白色石城，尖塔、拱桥与露台借山体高差展开。冷灰石材、薄雾与远处天光构成精灵领地的肃穆轮廓，也是地脉星辰观测的重要据点。" data-keywords="卢克斯 / 崖壁圣城 / 飞瀑白堡 / 精灵领地 / 冷灰石色" data-behind="参考中世纪山城与哥特尖塔的比例，把观星与地脉节点转译为高处尖塔和观景台；筛选草图后手工收束瀑布水雾与石墙边缘，避免过度奇幻的光污染。">
+  <div class="card-img-wrap"><span class="scene-index-badge">场景 02</span><img class="card-img" src="assets/scenes/scene-2.jpg" alt="卢克斯 · 崖壁圣城"></div>
+  <figcaption><span>卢克斯 · 崖壁圣城</span><small>精灵领地｜飞瀑白堡与悬崖尖塔</small></figcaption>
+</figure>
+<figure class="card landscape scene-card lightbox-item" id="scene-3" data-cat="human" data-desc="人类平原上的大型城邦，厚重石墙、门楼、钟塔与宽阔商道构成主要天际线。城邦依靠农业、贸易与手工业维系军队，城墙内外保留着中世纪晚期的等级秩序与生活烟火气。" data-keywords="奥图斯 / 人类王城 / 石砌城墙 / 中世纪城邦 / 冷兵器时代" data-behind="依据“中世纪十三至十四世纪、冷兵器城邦”的约束筛选建筑形制，刻意去掉不符合时代的巨型工业构件，后期加强石材质感、尘土与阴天漫射光。">
+  <div class="card-img-wrap"><span class="scene-index-badge">场景 03</span><img class="card-img" src="assets/scenes/scene-3.jpg" alt="奥图斯 · 人类王城"></div>
+  <figcaption><span>奥图斯 · 人类王城</span><small>人类领地｜石砌王城与商贸关隘</small></figcaption>
+</figure>
+<figure class="card landscape scene-card lightbox-item" id="scene-4" data-cat="human" data-desc="人类诸邦中依托河谷与丘陵修筑的堡城视角，石桥、河道、城垛与营地组成防御纵深。这里既是要塞也是贸易集市，边境巡防骑士与普通旅人在同一条道路上穿行。" data-keywords="河谷城邦 / 人类骑士 / 防御关隘 / 石桥古堡 / 大地色系" data-behind="同一区域采用不同视点扩展空间可信度：第一视角强调王城规模，第二视角强调河谷防线；通过重复城门、塔楼等母题保持城邦视觉一致性。">
+  <div class="card-img-wrap"><span class="scene-index-badge">场景 04</span><img class="card-img" src="assets/scenes/scene-4.jpg" alt="奥图斯 · 山河城邦"></div>
+  <figcaption><span>奥图斯 · 山河城邦</span><small>人类领地｜河谷城堡与防卫前线</small></figcaption>
+</figure>
+<figure class="card landscape scene-card lightbox-item" id="scene-5" data-cat="dwarf" data-desc="开凿于环脊山脉深处的矮人地下城邦，巨型石柱、铁索桥、矿道与层叠殿堂沿岩层排布。暖色火光从熔炉与窗洞溢出，和冷蓝阴影形成强烈对比，体现矮人对岩石与空间的驯服。" data-keywords="凯尔杜尔 / 地下王城 / 矮人 / 铁桥矿道 / 炉火暖光" data-behind="把“岩层、锻造、契约”转化为巨大承重柱与严整几何构件；草图阶段对比多个地下空间透视，最后统一石材尺度与火光色温，避免杂乱洞穴感。">
+  <div class="card-img-wrap"><span class="scene-index-badge">场景 05</span><img class="card-img" src="assets/scenes/scene-5.jpg" alt="凯尔杜尔 · 地下王城"></div>
+  <figcaption><span>凯尔杜尔 · 地下王城</span><small>矮人领地｜山腹宫殿与铁桥矿道</small></figcaption>
+</figure>
+<figure class="card landscape scene-card lightbox-item" id="scene-6" data-cat="dwarf" data-desc="靠近地脉热源的重工核心，巨型锻炉、升降吊桥与刻着氏族契约铭文的石墙环绕熔核。矮人在这里锻打甲胄与符文器械，能源来自山地地热与环脉矿晶，而不是近代蒸汽机械。" data-keywords="熔核圣殿 / 矮人锻造 / 符文铭文 / 地热锻炉 / 低魔科技" data-behind="依据设定中的“中世纪铁器与矮人符文锻造”收束科技形态，保留巨型机械感但剔除蒸汽朋克管线，以手工石块、铁链与火光笔触统一画面。">
+  <div class="card-img-wrap"><span class="scene-index-badge">场景 06</span><img class="card-img" src="assets/scenes/scene-6.jpg" alt="凯尔杜尔 · 熔核圣殿"></div>
+  <figcaption><span>凯尔杜尔 · 熔核圣殿</span><small>矮人领地｜地底熔炉与符文巨门</small></figcaption>
+</figure>
+<figure class="card landscape scene-card lightbox-item" id="scene-7" data-cat="waste" data-desc="位于环蚀带边缘的荒原聚落，巨大的远古生物骸骨斜插地表，残破帐篷与木栅栏依附骨骼搭建。蚀化部族与流亡者在资源匮乏的环境中艰难求生，不是天生邪恶的怪物群像。" data-keywords="沃罗恩 / 荒原聚落 / 巨骸遗迹 / 蚀化边缘 / 生存悲剧" data-behind="围绕“蚀化部族是被环蚀扭曲的人而非纯怪物”这一设定筛选素材，强调生存痕迹、破损布料和巨骸尺度，后期压低饱和度并保留灰紫雾气。">
+  <div class="card-img-wrap"><span class="scene-index-badge">场景 07</span><img class="card-img" src="assets/scenes/scene-7.jpg" alt="沃罗恩 · 荒原巨骸聚落"></div>
+  <figcaption><span>沃罗恩 · 荒原巨骸聚落</span><small>荒原边缘｜巨骸、破帐与失落遗民</small></figcaption>
+</figure>
+<figure class="card landscape scene-card lightbox-item" id="scene-8" data-cat="waste" data-desc="赭红色岩层、干涸沟壑与被风沙削平的古道交错展开，远处孤立残墙暗示曾经繁荣的人类或精灵拓荒聚落。越向中心靠近，土地色彩越枯败，环蚀污染的痕迹也越明显。" data-keywords="赭土荒原 / 风蚀岩层 / 古战场 / 环蚀边缘 / 荒凉大地色" data-behind="使用沙漠层岩与古代关隘照片建立地貌参考，再通过厚涂笔刷概括大块赭色山体；弱化天空细节，让视线集中在荒原纵深与远方遗迹。">
+  <div class="card-img-wrap"><span class="scene-index-badge">场景 08</span><img class="card-img" src="assets/scenes/scene-8.jpg" alt="赭土荒原 · 风蚀古战场"></div>
+  <figcaption><span>赭土荒原 · 风蚀古战场</span><small>外环荒原｜干热岩层与风蚀遗迹</small></figcaption>
+</figure>
+<figure class="card landscape scene-card lightbox-item" id="scene-9" data-cat="void" data-desc="奥尔比斯同心大陆最内圈的禁忌之地，远古大战撕开的规则裂隙横贯天际，暗紫与灰蓝环脉雾霭向中心坍缩。虚空环本身不是神，而是环蚀法则在此形成的灾变源。" data-keywords="虚空环 / 中心禁区 / 环蚀源 / 同心大陆 / 史诗概念" data-behind="将世界观核心符号“圆环”具象化为天穹裂隙与地表环状遗迹，反复调整天空裂隙的比例与色彩饱和度，使其同时具备神圣秩序感与不可控的威胁感。">
+  <div class="card-img-wrap"><span class="scene-index-badge">场景 09</span><img class="card-img" src="assets/scenes/scene-9.jpg" alt="虚空环 · 世界涡心"></div>
+  <figcaption><span>虚空环 · 世界涡心</span><small>中心禁区｜法则裂隙与灾厄源头</small></figcaption>
+</figure>
+    </div>
+  </section>
+  </div>
+
+  <!-- 角色设计 -->
+  <div class="section-anchor" id="characters">
+  <div class="section-banner" id="bannerCharacters" style="background-image:url('assets/characters/banner.jpg');">
+    <div class="banner-inner">
+      <span class="banner-num">卷三 · 誓约与欲念</span>
+      <h2 class="banner-title">角色设计</h2>
+      <p class="banner-desc">六种秩序，一场诱惑；每一个人的抉择都在改写大陆的命运</p>
+    </div>
+  </div>
+  <section class="site-section" aria-label="角色设计">
+    <div class="part-heading"><h3>角色头像 · 七族核心人物</h3></div>
+    <p class="section-lead">每位角色的纯色圆底取自各自服饰与阵营主色。点击头像可打开对应角色的完整档案与原声试听。</p>
+    <div class="avatar-grid">
+      <article class="avatar-card" data-target="char-letheriel" tabindex="0" role="button" aria-label="查看莱瑟瑞尔详情">
+  <div class="avatar-ring"><img src="assets/avatars/avatar-1.png" alt="莱瑟瑞尔圆形头像"></div>
+  <h4>莱瑟瑞尔</h4><p>穹星精灵王</p>
+</article>
+<article class="avatar-card" data-target="char-galend" tabindex="0" role="button" aria-label="查看伽伦德详情">
+  <div class="avatar-ring"><img src="assets/avatars/avatar-2.png" alt="伽伦德圆形头像"></div>
+  <h4>伽伦德</h4><p>大地精灵王</p>
+</article>
+<article class="avatar-card" data-target="char-siran" tabindex="0" role="button" aria-label="查看希兰详情">
+  <div class="avatar-ring"><img src="assets/avatars/avatar-3.png" alt="希兰圆形头像"></div>
+  <h4>希兰</h4><p>云空精灵王</p>
+</article>
+<article class="avatar-card" data-target="char-maren" tabindex="0" role="button" aria-label="查看玛伦详情">
+  <div class="avatar-ring"><img src="assets/avatars/avatar-4.png" alt="玛伦圆形头像"></div>
+  <h4>玛伦</h4><p>渊海精灵王</p>
+</article>
+<article class="avatar-card" data-target="char-brolin" tabindex="0" role="button" aria-label="查看布罗林详情">
+  <div class="avatar-ring"><img src="assets/avatars/avatar-5.png" alt="布罗林圆形头像"></div>
+  <h4>布罗林</h4><p>矮人领主</p>
+</article>
+<article class="avatar-card" data-target="char-alan" tabindex="0" role="button" aria-label="查看艾兰·瓦伦详情">
+  <div class="avatar-ring"><img src="assets/avatars/avatar-6.png" alt="艾兰·瓦伦圆形头像"></div>
+  <h4>艾兰·瓦伦</h4><p>人类骑士</p>
+</article>
+<article class="avatar-card" data-target="char-esen" tabindex="0" role="button" aria-label="查看埃瑟恩详情">
+  <div class="avatar-ring"><img src="assets/avatars/avatar-7.png" alt="埃瑟恩圆形头像"></div>
+  <h4>埃瑟恩</h4><p>蚀化部族首领</p>
+</article>
+    </div>
+
+    <div class="part-heading"><h3>角色全家福与关系网络</h3></div>
+    <div class="overview-grid">
+      <figure class="card landscape overview-card lightbox-item" data-title="角色全家福" data-desc="七位核心人物同框概念图，对照精灵各支系、人类骑士、矮人领主与埃瑟恩之间的体型、服装层次和气质差异。" data-keywords="角色全家福 / 油画厚涂 / 体型对比 / 角色设计">
+        <div class="card-img-wrap"><img class="card-img" src="assets/characters/group.jpg" alt="七位核心角色全家福"></div>
+        <figcaption><span>角色全家福</span><small>七大角色同框 · 点击查看大图</small></figcaption>
+      </figure>
+      <figure class="card landscape overview-card lightbox-item" data-title="角色关系图" data-desc="以环蚀警戒联盟、精灵共荣盟约与埃瑟恩的蚀化势力为主要线索整理的人物关系图。金色连线代表盟约与合作，灰蓝虚线代表信使联络，暗红连线代表对立与侵蚀。" data-keywords="人物关系图 / 环蚀警戒联盟 / 精灵共荣盟约 / 敌友关系">
+        <div class="card-img-wrap"><img class="card-img" src="assets/characters/relations.jpg" alt="环世界七名核心人物关系图"></div>
+        <figcaption><span>人物关系图</span><small>盟友、旧识、信使与宿敌关系一览</small></figcaption>
+      </figure>
+    </div>
+    <div class="relation-notes">
+      <div class="relation-note hostile"><strong>莱瑟瑞尔 ↔ 埃瑟恩</strong><p>昔日同窗与挚友，如今分别站在秩序修复与环蚀裂隙的两端，是全书最沉重的宿敌关系。</p></div>
+      <div class="relation-note"><strong>伽伦德 ↔ 布罗林</strong><p>古林与矿脉边界曾因旧契约争执，面对共同外敌又以古老盟约并肩，关系在摩擦与承诺之间拉扯。</p></div>
+      <div class="relation-note"><strong>希兰 · 跨阵营信使</strong><p>与六大阵营都保持讯息往来，连对立阵营也默认他的信使身份，是最脆弱也最不可替代的沟通桥梁。</p></div>
+      <div class="relation-note"><strong>艾兰与玛伦 · 调停者</strong><p>艾兰在人类诸邦与异族之间奔走调停；玛伦通过月纱水母与海流异动预警环蚀，为联盟提供深海情报。</p></div>
+    </div>
+
+    <div class="part-heading"><h3>角色立绘档案与声音</h3></div>
+    <p class="section-lead">点击角色立绘卡查看性格、背景、种族、阵营、技能、武器与材质细节。详情弹窗顶部的图片标签可切换立绘、三视图、头像和角色卡面，底部“角色声音”播放从宣传片截取的原声片段。</p>
+    <div class="character-gallery">
+      <div class="dossier-guide ornate-panel">
+        <h4>人物卷宗导览</h4>
+        <p>七位核心人物构成《环世界》角色群像，不设多余原创角色。</p>
+        <ul>
+          <li>点击头像或立绘卡：打开详情</li>
+          <li>切换标签：查看三视图与角色卡</li>
+          <li>角色声音：试听宣传片原声段落</li>
+          <li>点击图片：放大查看细节</li>
+        </ul>
+      </div>
+      <figure class="card portrait char-card" id="char-letheriel" data-behind="角色卡由“星象王庭、冷银与深靛色、克制王者”三个核心识别点出发：先确定高瘦修长轮廓，再用星轨肩饰和银色礼甲强化身份；三视图统一正侧背服装层数与长袍垂坠，最后按伦勃朗式侧光统一立绘光影。">
+  <div class="card-img-wrap"><span class="role-badge">穹星王庭</span><img class="card-img" src="assets/characters/character-1.jpg" alt="莱瑟瑞尔角色立绘"></div>
+  <figcaption><span>莱瑟瑞尔</span><small>穹星精灵王 · 四大精灵共主</small></figcaption>
+</figure>
+<template class="char-detail-data" data-target="char-letheriel">
+  <div class="char-image" data-label="角色立绘" data-src="assets/characters/character-1.jpg"></div>
+  <div class="char-image" data-label="三视图" data-src="assets/characters/turnaround-1.jpg"></div>
+  <div class="char-image" data-label="角色头像" data-src="assets/avatars/avatar-1.png"></div>
+  <div class="char-image" data-label="角色卡面" data-src="assets/characters/card-1-thumb.jpg" data-full="assets/characters/card-1.jpg"></div>
+  <div class="char-field" data-label="性格特点">克制、公正、审慎而自律；习惯先倾听不同阵营的意见，再以多数决和古老誓约作出裁决。
+对星辰轨迹与秩序有近乎固执的信任，悲痛不轻易外露，常把王的责任置于个人情感之上。</div>
+  <div class="char-field" data-label="角色背景">出生于穹星王庭星象祭司家族，少年随尤尼卡神官学习星辰轨道与环脉观测，青年时期游历大地、云空与渊海三领。前任王退位后依四大精灵共主推举制继位。
+他曾与埃瑟恩同窗研习环脉共振，亲眼看着昔日同门被执念与环蚀一步步吞噬，因此成为环蚀警戒联盟最坚定的发起人。</div>
+  <div class="char-field" data-label="种族">穹星精灵（四大精灵王庭之一，崇尚星象、知识与环脉观测）</div>
+  <div class="char-field" data-label="阵营">精灵共荣盟约 · 环蚀警戒联盟核心发起者</div>
+  <div class="char-field" data-label="技能">星辰轨道推算与预言观测
+地脉、星辰双系环脉感知
+星银长剑剑术与星象法杖增幅
+多阵营议事、裁决与战时统筹</div>
+  <div class="char-field" data-label="短板与代价">对旧友埃瑟恩仍存复杂情感，在涉及对方的决断上偶尔会迟疑；长期把胜利与失败都归咎于自己，不擅长向同伴袒露软弱。</div>
+  <div class="char-field" data-label="武器" data-img="assets/weapons/weapon-1.png">星银长剑（礼战与实战兼用的冷银长剑）与星象法杖。
+配图为武器系列中的星银长剑，护格与剑身冷银嵌纹呼应其星轨权柄。</div>
+  <div class="char-field" data-label="服饰细节">深靛色星纹长袍外披银灰礼服披肩，肩部与胸前采用轻薄锻银甲片；腰封、护腕与星盘护符大量使用旧金和冷银纹样。</div>
+  <div class="char-material" data-label="材质局部" data-img="assets/characters/material-1.jpg">以下局部裁自角色立绘本体，用于观察冷银甲片、星纹织物、皮革束带与金属扣件的真实材质层次。</div>
+  <div class="char-pattern" data-label="角色纹样" data-img="assets/patterns/pattern-1.jpg">穹星图腾以星轨、同心环与星芒构成秩序感，呼应凯卢斯的天穹星轨权柄，以及王庭观星传统与誓约精神。</div>
+  <div class="char-color-card" data-label="角色色卡"><div class="char-color" data-color="#1f2d4a">深靛蓝</div><div class="char-color" data-color="#c7cdd4">星银</div><div class="char-color" data-color="#b9934f">旧金</div><div class="char-color" data-color="#e7e1d2">月白</div><div class="char-color" data-color="#405864">暗青</div></div>
+  <div class="char-slogan">“星辰不以一时的黑暗改变轨迹，王亦如此。”</div>
+  <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice-1.mp3" data-caption="环脉之力，是万物的源泉。"></div>
+  <div class="char-behind-data">角色卡由“星象王庭、冷银与深靛色、克制王者”三个核心识别点出发：先确定高瘦修长轮廓，再用星轨肩饰和银色礼甲强化身份；三视图统一正侧背服装层数与长袍垂坠，最后按伦勃朗式侧光统一立绘光影。</div>
+</template><figure class="card portrait char-card" id="char-galend" data-behind="为了和穹星精灵的精致礼服区分，立绘主动压低华丽度：采用粗糙布料、旧皮甲与不对称护肩塑造林地行者气质；三视图重点统一背后箭囊、腰带层数与披风长度。">
+  <div class="card-img-wrap"><span class="role-badge">大地古林</span><img class="card-img" src="assets/characters/character-2.jpg" alt="伽伦德角色立绘"></div>
+  <figcaption><span>伽伦德</span><small>大地精灵王 · 古林与地脉守护者</small></figcaption>
+</figure>
+<template class="char-detail-data" data-target="char-galend">
+  <div class="char-image" data-label="角色立绘" data-src="assets/characters/character-2.jpg"></div>
+  <div class="char-image" data-label="三视图" data-src="assets/characters/turnaround-2.jpg"></div>
+  <div class="char-image" data-label="角色头像" data-src="assets/avatars/avatar-2.png"></div>
+  <div class="char-image" data-label="角色卡面" data-src="assets/characters/card-2-thumb.jpg" data-full="assets/characters/card-2.jpg"></div>
+  <div class="char-field" data-label="性格特点">温厚坚定、护短重诺，平日少言却极具行动力。对土地、古林与生命循环怀有深厚敬意，危急时刻总是最先站在族人前方。</div>
+  <div class="char-field" data-label="角色背景">出身大地精灵猎户与林地守护者家庭，幼年随长辈在古林、圣树根系与河谷之间迁徙狩猎。曾多次调解荒原部族与林地边界的冲突，被各族长老推举为大地精灵王。
+他与矮人氏族维持着古老的矿脉与林地契约，也是最早响应环蚀警戒联盟的精灵王之一。</div>
+  <div class="char-field" data-label="种族">大地精灵（掌管地脉、森林、河谷与矿脉生机）</div>
+  <div class="char-field" data-label="阵营">大地古林盟邦 · 精灵共荣盟约 · 环蚀警戒联盟</div>
+  <div class="char-field" data-label="技能">灵木长弓精准射击
+林地追踪、气息辨识与隐蔽
+地脉地动感知与根系预警
+古木疗伤及林地游击防御</div>
+  <div class="char-field" data-label="短板与代价">对破坏古林与伤害无辜者的人极难宽恕；习惯独自承担前线压力，面对繁琐宫廷辞令缺乏耐心。</div>
+  <div class="char-field" data-label="武器" data-img="assets/weapons/weapon-2.png">灵木长弓（古木弓胎配骨角与兽筋弦）与随身猎刀。
+配图为武器系列中的灵木长弓与羽箭设定图。</div>
+  <div class="char-field" data-label="服饰细节">橄榄绿与赭棕多层猎装，外罩磨损皮革护肩、护腕与宽腰带；披风和腰侧缀有叶片、兽牙、羽毛等林地信物。</div>
+  <div class="char-material" data-label="材质局部" data-img="assets/characters/material-2.jpg">局部展示粗织猎装布、鞣制牛皮、皮革缝线、木质配件与披风纤维的磨损质感。</div>
+  <div class="char-pattern" data-label="角色纹样" data-img="assets/patterns/pattern-2.jpg">大地图腾以循环圆纹与地脉符号构成生命轮回意象，呼应忒卢斯的地脉权柄和古林誓约。</div>
+  <div class="char-color-card" data-label="角色色卡"><div class="char-color" data-color="#4b5d3a">苔绿</div><div class="char-color" data-color="#6b4a31">皮革棕</div><div class="char-color" data-color="#817b70">岩灰</div><div class="char-color" data-color="#c7b898">亚麻</div><div class="char-color" data-color="#c5923e">琥珀</div></div>
+  <div class="char-slogan">“根扎得越深，越懂得在风暴来时守住土地。”</div>
+  <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice-2.mp3" data-caption="各族拿起武器，守护疆土。"></div>
+  <div class="char-behind-data">为了和穹星精灵的精致礼服区分，立绘主动压低华丽度：采用粗糙布料、旧皮甲与不对称护肩塑造林地行者气质；三视图重点统一背后箭囊、腰带层数与披风长度。</div>
+</template><figure class="card portrait char-card" id="char-siran" data-behind="希兰的识别重点是“轻”和“动”：衣摆与披帛在静态立绘中也保留风吹方向，甲片面积缩小以免显得笨重。三视图中特别检查披帛从正面与背面的连接位置，避免生成常见的左右断裂。">
+  <div class="card-img-wrap"><span class="role-badge">云海长风</span><img class="card-img" src="assets/characters/character-3.jpg" alt="希兰角色立绘"></div>
+  <figcaption><span>希兰</span><small>云空精灵王 · 跨阵营信使</small></figcaption>
+</figure>
+<template class="char-detail-data" data-target="char-siran">
+  <div class="char-image" data-label="角色立绘" data-src="assets/characters/character-3.jpg"></div>
+  <div class="char-image" data-label="三视图" data-src="assets/characters/turnaround-3.jpg"></div>
+  <div class="char-image" data-label="角色头像" data-src="assets/avatars/avatar-3.png"></div>
+  <div class="char-image" data-label="角色卡面" data-src="assets/characters/card-3-thumb.jpg" data-full="assets/characters/card-3.jpg"></div>
+  <div class="char-field" data-label="性格特点">自由敏锐、诙谐通透，观察力极强。厌恶繁琐礼法，却极看重朋友的托付；对风向、地形和陌生人情绪的变化都异常敏感。</div>
+  <div class="char-field" data-label="角色背景">成长于云海高地的游牧部族，自幼熟悉季风、云海航线和山脉之间的隐秘古道。成年后成为各部族之间传递盟约与警讯的信使。
+凭借横跨族群的人脉，他仍保持着与埃瑟恩旧部的间接联络，是环蚀边缘与秩序阵营之间少见的沟通渠道。</div>
+  <div class="char-field" data-label="种族">云空精灵（栖居于云海高地，崇拜长风、飞鸟与迁徙自由）</div>
+  <div class="char-field" data-label="阵营">云空自由盟邦 · 精灵共荣盟约 · 跨阵营信使</div>
+  <div class="char-field" data-label="技能">风候预判与云海导航
+轻弓远射与云木投矛
+快速讯息传递与多点情报网
+隐匿侦察、地形记忆与外交调解</div>
+  <div class="char-field" data-label="短板与代价">不喜欢被长久困在王庭政务中，有时为坚持“任何人的讯息都能送到”的中立，冒险进入交战区域。</div>
+  <div class="char-field" data-label="武器" data-img="assets/weapons/weapon-3.png">云木投矛与轻弓（云空游牧军团常见武备）。
+详情配图展示武器系列中的云木投矛，轻长矛杆与棱锥矛尖适合高速轻装行动。</div>
+  <div class="char-field" data-label="服饰细节">浅灰蓝与米白色云纹衣袍，外覆多层轻薄披帛，肩部佩流线型轻甲，发间与衣摆点缀羽饰，整体轮廓强调飘逸与速度感。</div>
+  <div class="char-material" data-label="材质局部" data-img="assets/characters/material-3.jpg">立绘局部裁取轻纱披帛、磨光银白甲片、细麻衣料与羽饰细节。</div>
+  <div class="char-pattern" data-label="角色纹样" data-img="assets/patterns/pattern-3.jpg">云空图腾以旋云、风羽和环形气流构成流动的环形结构，呼应埃瑟天风与自由信使的传统。</div>
+  <div class="char-color-card" data-label="角色色卡"><div class="char-color" data-color="#e8eceb">云白</div><div class="char-color" data-color="#7f9fb0">雾蓝</div><div class="char-color" data-color="#4f7c83">风青</div><div class="char-color" data-color="#b9c1c3">银灰</div><div class="char-color" data-color="#d3b674">浅金</div></div>
+  <div class="char-slogan">“风不会被城墙留住，真话也不该被阵营扣下。”</div>
+  <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice-3.mp3" data-caption="古老的精灵，守着世界最初的光。"></div>
+  <div class="char-behind-data">希兰的识别重点是“轻”和“动”：衣摆与披帛在静态立绘中也保留风吹方向，甲片面积缩小以免显得笨重。三视图中特别检查披帛从正面与背面的连接位置，避免生成常见的左右断裂。</div>
+</template><figure class="card portrait char-card" id="char-maren" data-behind="玛伦的设计难点是避免“红发紫裙”变成普通女法师：通过大面积硬质银甲与尖锐肩棱强化王者威压，再用长而厚重的披风对应深海体积感。角色三视图补齐了正、侧、背三个角度，确保链剑与披风结构统一。">
+  <div class="card-img-wrap"><span class="role-badge">渊海王庭</span><img class="card-img" src="assets/characters/character-4.jpg" alt="玛伦角色立绘"></div>
+  <figcaption><span>玛伦</span><small>渊海精灵王 · 潮汐与深海守望者</small></figcaption>
+</figure>
+<template class="char-detail-data" data-target="char-maren">
+  <div class="char-image" data-label="角色立绘" data-src="assets/characters/character-4.jpg"></div>
+  <div class="char-image" data-label="三视图" data-src="assets/characters/turnaround-4.jpg"></div>
+  <div class="char-image" data-label="角色头像" data-src="assets/avatars/avatar-4.png"></div>
+  <div class="char-image" data-label="角色卡面" data-src="assets/characters/card-4-thumb.jpg" data-full="assets/characters/card-4.jpg"></div>
+  <div class="char-field" data-label="性格特点">深邃冷静、坚韧忠诚，习惯把真实情绪藏在海面之下。对族人、海域与月纱水母生态有强烈守护欲，必要时表现出近乎铁腕的决断。</div>
+  <div class="char-field" data-label="角色背景">出身于渊海精灵潮汐祭礼世家，熟悉深海压力、海流与环脉水下节点。其王权需平衡祭司评议与领主议事，也长期与海生族群协商渔场边界。
+月纱水母群在环蚀海潮中的异常迁徙，是她预判海底环蚀扩散的重要依据。</div>
+  <div class="char-field" data-label="种族">渊海精灵（掌控深海、海沟、潮汐与水下环脉节点）</div>
+  <div class="char-field" data-label="阵营">渊海潮汐议会 · 精灵共荣盟约 · 环蚀警戒联盟</div>
+  <div class="char-field" data-label="技能">潮汐链剑近战
+深海压强护盾与水压冲击
+海流操控与水下寻路
+水语聆听、生物共感与潮汐净化</div>
+  <div class="char-field" data-label="短板与代价">习惯把族群秘密与海洋灾变独自扛下，对陌生人戒备较重；局势恶化时宁可独自潜入深海，也不愿轻易求援。</div>
+  <div class="char-field" data-label="武器" data-img="assets/weapons/weapon-4.png">主武器为设定中的“潮汐链剑”，可在近身直剑与锁链鞭剑形态间切换。
+下方配图为新的无背景贝金长剑设定图，作为渊海王庭紫晶礼佩剑的材质参考，角色主武器文字设定仍为潮汐链剑。</div>
+  <div class="char-field" data-label="服饰细节">深紫叠摆长袍外覆冷银浮雕铠甲，肩甲尖棱如贝壳棱脊；暗红长发与紫水晶饰物形成鲜明个人标识，披风内衬有金线海潮纹。</div>
+  <div class="char-material" data-label="材质局部" data-img="assets/characters/material-4.jpg">局部展示深紫厚绒织物、冷银浮雕甲片与紫水晶嵌饰的冷暖对比。</div>
+  <div class="char-pattern" data-label="角色纹样" data-img="assets/patterns/pattern-4.jpg">渊海图腾以潮汐涡纹、月相与深海螺旋构成母题，呼应玛瑞乌斯海洋与记忆的权柄。</div>
+  <div class="char-color-card" data-label="角色色卡"><div class="char-color" data-color="#382547">深海紫</div><div class="char-color" data-color="#aebac5">银蓝</div><div class="char-color" data-color="#7a2f32">酒红</div><div class="char-color" data-color="#9e804d">暗金</div><div class="char-color" data-color="#1e2b38">墨蓝</div></div>
+  <div class="char-slogan">“海洋吞得下秘密，却藏不住正在靠近的黑暗。”</div>
+  <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice-4.mp3" data-caption="深海之中，亦有守望者。"></div>
+  <div class="char-behind-data">玛伦的设计难点是避免“红发紫裙”变成普通女法师：通过大面积硬质银甲与尖锐肩棱强化王者威压，再用长而厚重的披风对应深海体积感。角色三视图补齐了正、侧、背三个角度，确保链剑与披风结构统一。</div>
+</template><figure class="card portrait char-card" id="char-brolin" data-behind="矮人身高设定约132厘米，通过宽肩厚甲、低重心与编须比例强化敦实感。与精灵立绘对比三视图时可明显看出体型差异；材质上强调厚钢板铆钉与磨损边缘，而非精灵式流线护甲。">
+  <div class="card-img-wrap"><span class="role-badge">铁誓氏族</span><img class="card-img" src="assets/characters/character-5.jpg" alt="布罗林角色立绘"></div>
+  <figcaption><span>布罗林</span><small>矮人领主 · 铁誓氏族守护者</small></figcaption>
+</figure>
+<template class="char-detail-data" data-target="char-brolin">
+  <div class="char-image" data-label="角色立绘" data-src="assets/characters/character-5.jpg"></div>
+  <div class="char-image" data-label="三视图" data-src="assets/characters/turnaround-5.jpg"></div>
+  <div class="char-image" data-label="角色头像" data-src="assets/avatars/avatar-5.png"></div>
+  <div class="char-image" data-label="角色卡面" data-src="assets/characters/card-5-thumb.jpg" data-full="assets/characters/card-5.jpg"></div>
+  <div class="char-field" data-label="性格特点">豪爽刚毅、重诺守义，极富氏族荣誉感。欣赏直来直去的谈判，痛恨背誓与巧言欺骗；对盟友慷慨，对违约者绝不退让。</div>
+  <div class="char-field" data-label="角色背景">出自凯尔杜尔名门铁誓氏族，青年时主持过熔核圣殿外环的军备锻造与契约签订。曾因一座边境矿脉的归属与旧债条款和伽伦德短暂争执，但在环蚀威胁上升后，双方重新以古老契约确认共同防线。</div>
+  <div class="char-field" data-label="种族">矮人（环脊山脉地下王城与锻造氏族）</div>
+  <div class="char-field" data-label="阵营">凯尔杜尔铁誓氏族 · 矮人氏族议会 · 环蚀警戒联盟</div>
+  <div class="char-field" data-label="技能">崩山巨锤破阵猛击
+符文重盾阵地防御
+矿石辨识与武器锻造
+矮人符文附魔与氏族誓约铭文</div>
+  <div class="char-field" data-label="短板与代价">对契约字面条款过于执着，容易把文字争议激化；怒火被挑起时，倾向用决斗而非谈判解决问题。</div>
+  <div class="char-field" data-label="武器" data-img="assets/weapons/weapon-5.png">崩山巨锤与符文重盾。
+详情配图展示武器系列中的巨型符文战锤，厚重锤头与几何铭文贴合矮人符文锻造体系。</div>
+  <div class="char-field" data-label="服饰细节">厚重复古铆接钢甲覆盖躯干与肩部，红棕长须编成多股并套金属须环；毛皮战袍披在甲胄外侧，全身刻有几何铭文。</div>
+  <div class="char-material" data-label="材质局部" data-img="assets/characters/material-5.jpg">局部观察厚钢锻面、铁锈氧化色、红棕胡须纤维与粗厚毛皮领的堆叠层次。</div>
+  <div class="char-pattern" data-label="角色纹样" data-img="assets/patterns/pattern-5.jpg">矮人图腾以炉火、矿脉、几何回纹与誓约印记构成，体现契约高于私利、锻造见证荣誉的氏族价值观。</div>
+  <div class="char-color-card" data-label="角色色卡"><div class="char-color" data-color="#b65e2e">炉火橙</div><div class="char-color" data-color="#4c4f52">铁灰</div><div class="char-color" data-color="#6a3a2a">红棕</div><div class="char-color" data-color="#b28b46">黄铜</div><div class="char-color" data-color="#292726">岩黑</div></div>
+  <div class="char-slogan">“铁会生锈，刻在石头上的誓约不会。”</div>
+  <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice-5.mp3" data-caption="熔炉锻造坚甲，以御侵蚀。"></div>
+  <div class="char-behind-data">矮人身高设定约132厘米，通过宽肩厚甲、低重心与编须比例强化敦实感。与精灵立绘对比三视图时可明显看出体型差异；材质上强调厚钢板铆钉与磨损边缘，而非精灵式流线护甲。</div>
+</template><figure class="card portrait char-card" id="char-alan" data-behind="艾兰需要“像普通士兵又能看出贵族血统”的平衡：铠甲不使用夸张幻想造型，而采用历史锁子甲与包铁盾；深蓝披风与面疤是远距离识别符号，角色卡面板同时呈现轻装与战甲两套轮廓。">
+  <div class="card-img-wrap"><span class="role-badge">人类诸邦</span><img class="card-img" src="assets/characters/character-6.jpg" alt="艾兰·瓦伦角色立绘"></div>
+  <figcaption><span>艾兰·瓦伦</span><small>人类骑士 · 跨族联防调停人</small></figcaption>
+</figure>
+<template class="char-detail-data" data-target="char-alan">
+  <div class="char-image" data-label="角色立绘" data-src="assets/characters/character-6.jpg"></div>
+  <div class="char-image" data-label="三视图" data-src="assets/characters/turnaround-6.jpg"></div>
+  <div class="char-image" data-label="角色头像" data-src="assets/avatars/avatar-6.png"></div>
+  <div class="char-image" data-label="角色卡面" data-src="assets/characters/card-6-thumb.jpg" data-full="assets/characters/card-6.jpg"></div>
+  <div class="char-field" data-label="性格特点">正直果敢、务实可靠，不以种族或出身论人。对平民与异乡旅者有强烈保护欲，比传统骑士更懂妥协、谈判与政治现实。</div>
+  <div class="char-field" data-label="角色背景">出生于奥图斯边境伯爵家族，年轻时在边地巡防队服役，左脸伤痕来自一次护送难民穿越荒原边缘的战斗。亲历小邦领主苛捐与环蚀匪患后，主张以跨族联防代替各自为战，成为人类诸邦与精灵、矮人之间的关键调停人。</div>
+  <div class="char-field" data-label="种族">人类（寿命短暂、繁衍力与适应力强，诸邦林立）</div>
+  <div class="char-field" data-label="阵营">奥图斯人类诸邦 · 环蚀警戒联盟人类代表</div>
+  <div class="char-field" data-label="技能">制式长剑剑术
+包铁木盾与步兵盾阵
+骑术与边境长途行军
+伤员急救、营地统筹与多方外交斡旋</div>
+  <div class="char-field" data-label="短板与代价">容易把平民伤亡视为自己的失职；在贵族议会和战场现实之间两头承压，偶尔会过度相信谈判能换取时间。</div>
+  <div class="char-field" data-label="武器" data-img="assets/weapons/weapon-6.png">制式钢制长剑与包铁木盾。
+配图展示武器系列中的长剑与圆盾组合，木盾包铁边和盾徽体现人类实用主义装备观。</div>
+  <div class="char-field" data-label="服饰细节">深蓝色旧羊毛披风配圆形星纹铜扣，内穿铆接锁子甲与旧皮肩带；护膝、护腕与绑带布满行军磨损与修补痕迹。</div>
+  <div class="char-material" data-label="材质局部" data-img="assets/characters/material-6.jpg">局部观察锁子甲铁环反光、深蓝披风纤维、旧皮背带与钢质护腕的使用痕迹。</div>
+  <div class="char-pattern" data-label="角色纹样" data-img="assets/patterns/pattern-6.jpg">人类纹章以盾徽、开拓与守护为视觉核心，象征奥图斯诸邦对家园、契约与共同防线的认同。</div>
+  <div class="char-color-card" data-label="角色色卡"><div class="char-color" data-color="#233b59">王旗蓝</div><div class="char-color" data-color="#8c9294">链甲银</div><div class="char-color" data-color="#5b3e2b">皮革棕</div><div class="char-color" data-color="#b3914d">旧铜金</div><div class="char-color" data-color="#cbb48a">麦色</div></div>
+  <div class="char-slogan">“城墙守不住所有承诺，但站在墙前的人可以。”</div>
+  <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice-6.mp3" data-caption="人类在大地之上，筑造家园。"></div>
+  <div class="char-behind-data">艾兰需要“像普通士兵又能看出贵族血统”的平衡：铠甲不使用夸张幻想造型，而采用历史锁子甲与包铁盾；深蓝披风与面疤是远距离识别符号，角色卡面板同时呈现轻装与战甲两套轮廓。</div>
+</template><figure class="card portrait char-card" id="char-esen" data-behind="设计刻意避免把埃瑟恩画成纯粹“恶魔怪物”：保留人类与精灵修长的骨架比例和旧式长袍剪裁，让观众仍能看出他与莱瑟瑞尔同窗出身的痕迹；异化重点放在不对称骨刺、暗紫脉络和腐败材质上。">
+  <div class="card-img-wrap"><span class="role-badge">环蚀部族</span><img class="card-img" src="assets/characters/character-7.jpg" alt="埃瑟恩角色立绘"></div>
+  <figcaption><span>埃瑟恩</span><small>蚀化部族首领 · 环蚀诱惑的具象</small></figcaption>
+</figure>
+<template class="char-detail-data" data-target="char-esen">
+  <div class="char-image" data-label="角色立绘" data-src="assets/characters/character-7.jpg"></div>
+  <div class="char-image" data-label="三视图" data-src="assets/characters/turnaround-7.jpg"></div>
+  <div class="char-image" data-label="角色头像" data-src="assets/avatars/avatar-7.png"></div>
+  <div class="char-image" data-label="角色卡面" data-src="assets/characters/card-7-thumb.jpg" data-full="assets/characters/card-7.jpg"></div>
+  <div class="char-field" data-label="性格特点">执念深重、骄傲敏感，极具思想煽动力。把秩序阵营的抛弃视为一切痛苦的根源，用个人理想与旧伤吸引追随者，又在追求力量的过程中不断牺牲身边人。</div>
+  <div class="char-field" data-label="角色背景">曾是穹星王庭环脉研究院最年轻的天才学者之一，与莱瑟瑞尔同窗研习环脉共振。因坚持危险试验被保守议会封禁后，带领追随者迁往荒原边缘，试图直接汲取环蚀能量打破旧秩序。
+长年侵蚀使他的躯体与心智发生不可逆异变，最终成为蚀化部族的精神领袖，也是莱瑟瑞尔最沉重的宿敌。</div>
+  <div class="char-field" data-label="种族">蚀化者（原为穹星精灵血脉，长期接触环蚀后躯体与心智异变）</div>
+  <div class="char-field" data-label="阵营">蚀化部族首领 · 环蚀警戒联盟共同敌人</div>
+  <div class="char-field" data-label="技能">环蚀腐蚀魔法与疫病雾
+环蚀骨刃近战侵蚀
+蛊惑、恐惧投射与追随者洗脑
+汲取环境环脉并扭曲局部法则</div>
+  <div class="char-field" data-label="短板与代价">躯体持续承受环蚀反噬，必须依赖高浓度环蚀环境维持力量；极端执念使他不惜牺牲旧部，忠诚与背叛的裂隙在部族内部不断扩大。</div>
+  <div class="char-field" data-label="武器" data-img="assets/weapons/weapon-7.png">环蚀骨刃（蚀化骨质、金属残片与锁链残骸结合的弯刃），挥动时释放腐蚀雾气。
+配图为武器系列中的环蚀骨刃设定图。</div>
+  <div class="char-field" data-label="服饰细节">破损层叠的黑褐长袍与骨刺披风，布面带有腐败绿和暗紫侵蚀斑纹；裸露皮肤布满暗紫脉络，肩背轮廓呈现不自然的异化突起。</div>
+  <div class="char-material" data-label="材质局部" data-img="assets/characters/material-7.jpg">局部观察风化骨片、腐败粗麻、锈蚀铁片与暗紫环蚀光斑的材质冲突。</div>
+  <div class="char-pattern" data-label="角色纹样" data-img="assets/patterns/pattern-7.jpg">蚀化图腾在古旧圆环徽章中融入放射状异化符号，象征“力量被欲望扭曲”的核心命题。</div>
+  <div class="char-color-card" data-label="角色色卡"><div class="char-color" data-color="#5a3b68">蚀紫</div><div class="char-color" data-color="#5f7354">腐绿</div><div class="char-color" data-color="#a59b87">骨灰</div><div class="char-color" data-color="#1b1918">焦黑</div><div class="char-color" data-color="#5e262a">暗血</div></div>
+  <div class="char-slogan">“既然旧世界不给裂隙留门，我就把门从里面撕开。”</div>
+  <div class="char-voice" data-label="角色声音" data-src="assets/characters/voice-7.mp3" data-caption="但环蚀的阴影，从未消散。虚空，一直在等待裂隙开启。"></div>
+  <div class="char-behind-data">设计刻意避免把埃瑟恩画成纯粹“恶魔怪物”：保留人类与精灵修长的骨架比例和旧式长袍剪裁，让观众仍能看出他与莱瑟瑞尔同窗出身的痕迹；异化重点放在不对称骨刺、暗紫脉络和腐败材质上。</div>
+</template>
+    </div>
+
+    <div class="part-heading"><h3>七套角色卡原画</h3></div>
+    <p class="section-lead">横版角色卡内含立绘、三视图、局部装备、色卡与设定说明。点击任意卡片可放大，再点“新窗口查看高清原图”即可放大阅读卡面小字。</p>
+    <div class="sheet-grid">
+      <figure class="card landscape sheet-card lightbox-item" data-full="assets/characters/card-1.jpg" data-desc="莱瑟瑞尔的横版角色设定卡，包含立绘、三视图、局部细节、色卡与世界观信息。打开后可点击放大或在新窗口查看高清原图阅读小字。" data-keywords="角色卡 / 三视图 / 色卡 / 莱瑟瑞尔 / 设定汇总">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/card-1-thumb.jpg" alt="莱瑟瑞尔角色卡"></div>
+  <figcaption><span>莱瑟瑞尔 · 角色设定卡</span><small>横版角色卡高清原图已内置，点击可缩放阅读</small></figcaption>
+</figure>
+<figure class="card landscape sheet-card lightbox-item" data-full="assets/characters/card-2.jpg" data-desc="伽伦德的横版角色设定卡，包含立绘、三视图、局部细节、色卡与世界观信息。打开后可点击放大或在新窗口查看高清原图阅读小字。" data-keywords="角色卡 / 三视图 / 色卡 / 伽伦德 / 设定汇总">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/card-2-thumb.jpg" alt="伽伦德角色卡"></div>
+  <figcaption><span>伽伦德 · 角色设定卡</span><small>横版角色卡高清原图已内置，点击可缩放阅读</small></figcaption>
+</figure>
+<figure class="card landscape sheet-card lightbox-item" data-full="assets/characters/card-3.jpg" data-desc="希兰的横版角色设定卡，包含立绘、三视图、局部细节、色卡与世界观信息。打开后可点击放大或在新窗口查看高清原图阅读小字。" data-keywords="角色卡 / 三视图 / 色卡 / 希兰 / 设定汇总">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/card-3-thumb.jpg" alt="希兰角色卡"></div>
+  <figcaption><span>希兰 · 角色设定卡</span><small>横版角色卡高清原图已内置，点击可缩放阅读</small></figcaption>
+</figure>
+<figure class="card landscape sheet-card lightbox-item" data-full="assets/characters/card-4.jpg" data-desc="玛伦的横版角色设定卡，包含立绘、三视图、局部细节、色卡与世界观信息。打开后可点击放大或在新窗口查看高清原图阅读小字。" data-keywords="角色卡 / 三视图 / 色卡 / 玛伦 / 设定汇总">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/card-4-thumb.jpg" alt="玛伦角色卡"></div>
+  <figcaption><span>玛伦 · 角色设定卡</span><small>横版角色卡高清原图已内置，点击可缩放阅读</small></figcaption>
+</figure>
+<figure class="card landscape sheet-card lightbox-item" data-full="assets/characters/card-5.jpg" data-desc="布罗林的横版角色设定卡，包含立绘、三视图、局部细节、色卡与世界观信息。打开后可点击放大或在新窗口查看高清原图阅读小字。" data-keywords="角色卡 / 三视图 / 色卡 / 布罗林 / 设定汇总">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/card-5-thumb.jpg" alt="布罗林角色卡"></div>
+  <figcaption><span>布罗林 · 角色设定卡</span><small>横版角色卡高清原图已内置，点击可缩放阅读</small></figcaption>
+</figure>
+<figure class="card landscape sheet-card lightbox-item" data-full="assets/characters/card-6.jpg" data-desc="艾兰·瓦伦的横版角色设定卡，包含立绘、三视图、局部细节、色卡与世界观信息。打开后可点击放大或在新窗口查看高清原图阅读小字。" data-keywords="角色卡 / 三视图 / 色卡 / 艾兰·瓦伦 / 设定汇总">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/card-6-thumb.jpg" alt="艾兰·瓦伦角色卡"></div>
+  <figcaption><span>艾兰·瓦伦 · 角色设定卡</span><small>横版角色卡高清原图已内置，点击可缩放阅读</small></figcaption>
+</figure>
+<figure class="card landscape sheet-card lightbox-item" data-full="assets/characters/card-7.jpg" data-desc="埃瑟恩的横版角色设定卡，包含立绘、三视图、局部细节、色卡与世界观信息。打开后可点击放大或在新窗口查看高清原图阅读小字。" data-keywords="角色卡 / 三视图 / 色卡 / 埃瑟恩 / 设定汇总">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/card-7-thumb.jpg" alt="埃瑟恩角色卡"></div>
+  <figcaption><span>埃瑟恩 · 角色设定卡</span><small>横版角色卡高清原图已内置，点击可缩放阅读</small></figcaption>
+</figure>
+    </div>
+
+    <div class="part-heading"><h3>角色三视图汇总</h3></div>
+    <div class="turnaround-grid">
+      <figure class="card landscape turnaround-card lightbox-item" data-desc="莱瑟瑞尔的正面、侧面与背面三视图设定，用于统一服装结构、武器位置与体型比例。" data-keywords="三视图 / 正面 / 侧面 / 背面 / 莱瑟瑞尔">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/turnaround-1.jpg" alt="莱瑟瑞尔三视图"></div>
+  <figcaption><span>莱瑟瑞尔 · 三视图</span><small>正、侧、背造型与装备比例对照</small></figcaption>
+</figure>
+<figure class="card landscape turnaround-card lightbox-item" data-desc="伽伦德的正面、侧面与背面三视图设定，用于统一服装结构、武器位置与体型比例。" data-keywords="三视图 / 正面 / 侧面 / 背面 / 伽伦德">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/turnaround-2.jpg" alt="伽伦德三视图"></div>
+  <figcaption><span>伽伦德 · 三视图</span><small>正、侧、背造型与装备比例对照</small></figcaption>
+</figure>
+<figure class="card landscape turnaround-card lightbox-item" data-desc="希兰的正面、侧面与背面三视图设定，用于统一服装结构、武器位置与体型比例。" data-keywords="三视图 / 正面 / 侧面 / 背面 / 希兰">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/turnaround-3.jpg" alt="希兰三视图"></div>
+  <figcaption><span>希兰 · 三视图</span><small>正、侧、背造型与装备比例对照</small></figcaption>
+</figure>
+<figure class="card landscape turnaround-card lightbox-item" data-desc="玛伦的正面、侧面与背面三视图设定，用于统一服装结构、武器位置与体型比例。" data-keywords="三视图 / 正面 / 侧面 / 背面 / 玛伦">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/turnaround-4.jpg" alt="玛伦三视图"></div>
+  <figcaption><span>玛伦 · 三视图</span><small>正、侧、背造型与装备比例对照</small></figcaption>
+</figure>
+<figure class="card landscape turnaround-card lightbox-item" data-desc="布罗林的正面、侧面与背面三视图设定，用于统一服装结构、武器位置与体型比例。" data-keywords="三视图 / 正面 / 侧面 / 背面 / 布罗林">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/turnaround-5.jpg" alt="布罗林三视图"></div>
+  <figcaption><span>布罗林 · 三视图</span><small>正、侧、背造型与装备比例对照</small></figcaption>
+</figure>
+<figure class="card landscape turnaround-card lightbox-item" data-desc="艾兰·瓦伦的正面、侧面与背面三视图设定，用于统一服装结构、武器位置与体型比例。" data-keywords="三视图 / 正面 / 侧面 / 背面 / 艾兰·瓦伦">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/turnaround-6.jpg" alt="艾兰·瓦伦三视图"></div>
+  <figcaption><span>艾兰·瓦伦 · 三视图</span><small>正、侧、背造型与装备比例对照</small></figcaption>
+</figure>
+<figure class="card landscape turnaround-card lightbox-item" data-desc="埃瑟恩的正面、侧面与背面三视图设定，用于统一服装结构、武器位置与体型比例。" data-keywords="三视图 / 正面 / 侧面 / 背面 / 埃瑟恩">
+  <div class="card-img-wrap"><img class="card-img" src="assets/characters/turnaround-7.jpg" alt="埃瑟恩三视图"></div>
+  <figcaption><span>埃瑟恩 · 三视图</span><small>正、侧、背造型与装备比例对照</small></figcaption>
+</figure>
+    </div>
+
+    <div class="part-heading"><h3>奇幻生物设定</h3></div>
+    <div class="grid-3">
+      <figure class="card portrait creature-card lightbox-item" data-desc="古林的守护意志具象。树人并非普通人类外形套上树皮，其身躯由树干、根须与苔藓长期生长而成。大地精灵与树人共生，但当环蚀污染土壤与根系时，树人也会陷入狂乱，不再分辨敌友。" data-keywords="树人 / 古林守护者 / 根系共生 / 环蚀污染" data-behind="设计时参考古树根瘤与躯干比例，避免直立人体化；强调树皮裂纹、附生苔藓与缓慢沉重的力量感。">
+        <div class="card-img-wrap"><img class="card-img" src="assets/creatures/creature-1.jpg" alt="树人奇幻生物设定"></div>
+        <figcaption><span>树人 · 古林意志</span><small>古林守护者与地脉共生体</small></figcaption>
+        <div class="card-body-text">根系承载长老记忆，环蚀则会唤醒它的狂怒。</div>
+      </figure>
+      <figure class="card portrait creature-card lightbox-item" data-desc="受环蚀扭曲的森林掠食者，藤蔓兼具伪装与缠绕功能，中空树洞分泌具有腐蚀性的黏液。设计目标是让它像‘森林生态中危险的顶级植物’，而不是凭空出现的魔幻首领。" data-keywords="食人树 / 环蚀植物 / 藤蔓诱捕 / 生态威胁" data-behind="设定过程中淘汰了过多面部怪物化的草稿，将视觉重心放回树皮、枝叶与捕食器官的植物结构。">
+        <div class="card-img-wrap"><img class="card-img" src="assets/creatures/creature-2.jpg" alt="食人树奇幻生物设定"></div>
+        <figcaption><span>食人树 · 林地掠食者</span><small>被环蚀扭曲的捕食植物</small></figcaption>
+        <div class="card-body-text">以藤蔓和枝叶伪装潜伏，危险来自森林生态本身。</div>
+      </figure>
+      <figure class="card portrait creature-card lightbox-item" data-desc="生活在深海环脉节点附近的半透明水母群，伞盖与触须会随潮汐发出柔和生物荧光。它们对环境中的环蚀波动极其敏感，常作为玛伦判断深海异变的生物征兆。" data-keywords="月纱水母 / 深海荧光 / 潮汐环脉 / 生物预警" data-behind="多版草稿发光强度过高，容易显得像科幻霓虹生物；最终压低饱和度，把光感收束到薄纱般的伞盖内部。">
+        <div class="card-img-wrap"><img class="card-img" src="assets/creatures/creature-3.jpg" alt="月纱水母奇幻生物设定"></div>
+        <figcaption><span>月纱水母 · 深海预兆</span><small>潮汐与环脉异动的活体信标</small></figcaption>
+        <div class="card-body-text">薄如月光纱衣的深海族群，用群体迁徙预兆灾厄。</div>
+      </figure>
+    </div>
+
+    <div class="part-heading"><h3>武器与工艺设计</h3></div>
+    <div class="weapon-grid">
+      <figure class="card weapon-card lightbox-item" data-desc="冷银细长剑身与枝状护格，兼具贵族礼器的精美轮廓和实战刺击线条，呼应穹星王庭的星轨秩序。" data-keywords="星银长剑 / 精灵王庭 / 冷银锻造" data-behind="武器概念设计遵循铁器与冷兵器时代的材质逻辑，先确定握持、重心与攻击方式，再通过厚涂高光表现金属磨损、木纹或骨质腐蚀。">
+  <div class="card-img-wrap"><img class="card-img" src="assets/weapons/weapon-1.png" alt="星银长剑武器设计"></div>
+  <figcaption><span>星银长剑</span><small>莱瑟瑞尔 · 星轨礼战佩剑</small></figcaption>
+</figure>
+<figure class="card weapon-card lightbox-item" data-desc="扭曲古木弓胎、深色骨角贴片与羽箭构成自然粗粝的质感，保留手工削制与长期林地使用的痕迹。" data-keywords="灵木长弓 / 大地精灵 / 古木工艺" data-behind="武器概念设计遵循铁器与冷兵器时代的材质逻辑，先确定握持、重心与攻击方式，再通过厚涂高光表现金属磨损、木纹或骨质腐蚀。">
+  <div class="card-img-wrap"><img class="card-img" src="assets/weapons/weapon-2.png" alt="灵木长弓武器设计"></div>
+  <figcaption><span>灵木长弓</span><small>伽伦德 · 古林猎人武器</small></figcaption>
+</figure>
+<figure class="card weapon-card lightbox-item" data-desc="修长轻矛杆、流线棱锥矛尖与尾端金属配重环，适合云海高地的快速机动、远袭与投掷。" data-keywords="云木投矛 / 云空精灵 / 轻装远袭" data-behind="武器概念设计遵循铁器与冷兵器时代的材质逻辑，先确定握持、重心与攻击方式，再通过厚涂高光表现金属磨损、木纹或骨质腐蚀。">
+  <div class="card-img-wrap"><img class="card-img" src="assets/weapons/weapon-3.png" alt="云木投矛武器设计"></div>
+  <figcaption><span>云木投矛</span><small>希兰 · 云空轻装武备</small></figcaption>
+</figure>
+<figure class="card weapon-card lightbox-item" data-desc="修长双刃剑身与紫晶十字护格，兼具礼仪佩剑的华贵感与实战比例；在武器系列中作为王庭或贵族佩剑参考。" data-keywords="贝金长剑 / 紫晶护格 / 佩剑设计" data-behind="武器概念设计遵循铁器与冷兵器时代的材质逻辑，先确定握持、重心与攻击方式，再通过厚涂高光表现金属磨损、木纹或骨质腐蚀。">
+  <div class="card-img-wrap"><img class="card-img" src="assets/weapons/weapon-4.png" alt="贝金长剑武器设计"></div>
+  <figcaption><span>贝金长剑</span><small>玛伦 · 紫晶王庭佩剑参考</small></figcaption>
+</figure>
+<figure class="card weapon-card lightbox-item" data-desc="厚重锤头刻满几何符文并以铆钉铁箍加固，长柄配重锤头构成强烈的破阵力量感，体现矮人冶金与铭文工艺。" data-keywords="巨型符文战锤 / 矮人锻造 / 符文工艺" data-behind="武器概念设计遵循铁器与冷兵器时代的材质逻辑，先确定握持、重心与攻击方式，再通过厚涂高光表现金属磨损、木纹或骨质腐蚀。">
+  <div class="card-img-wrap"><img class="card-img" src="assets/weapons/weapon-5.png" alt="巨型符文战锤武器设计"></div>
+  <figcaption><span>巨型符文战锤</span><small>布罗林 · 符文锻锤</small></figcaption>
+</figure>
+<figure class="card weapon-card lightbox-item" data-desc="直身长剑配包铁木圆盾与蓝色盾徽涂装，体现人类边境骑士剑盾并用、重视队形与生存性的装备逻辑。" data-keywords="长剑盾牌 / 人类骑士 / 冷兵器" data-behind="武器概念设计遵循铁器与冷兵器时代的材质逻辑，先确定握持、重心与攻击方式，再通过厚涂高光表现金属磨损、木纹或骨质腐蚀。">
+  <div class="card-img-wrap"><img class="card-img" src="assets/weapons/weapon-6.png" alt="盾剑组合武器设计"></div>
+  <figcaption><span>盾剑组合</span><small>艾兰 · 剑盾防御体系</small></figcaption>
+</figure>
+<figure class="card weapon-card lightbox-item" data-desc="弯曲如兽骨的钩刃、参差倒刺与锁链吊坠让整体轮廓呈现不安定的异化感，呼应环蚀侵蚀对正常形态的扭曲。" data-keywords="环蚀骨刃 / 埃瑟恩 / 异化武器" data-behind="武器概念设计遵循铁器与冷兵器时代的材质逻辑，先确定握持、重心与攻击方式，再通过厚涂高光表现金属磨损、木纹或骨质腐蚀。">
+  <div class="card-img-wrap"><img class="card-img" src="assets/weapons/weapon-7.png" alt="环蚀骨刃武器设计"></div>
+  <figcaption><span>环蚀骨刃</span><small>埃瑟恩 · 环蚀异化兵器</small></figcaption>
+</figure>
+    </div>
+  </section>
+  </div>
+
+  <!-- 图腾纹样 -->
+  <div class="section-anchor" id="totems">
+  <div class="section-banner" id="bannerTotems" style="background-image:url('assets/patterns/banner.jpg');">
+    <div class="banner-inner">
+      <span class="banner-num">卷四 · 血脉与印记</span>
+      <h2 class="banner-title">图腾纹样</h2>
+      <p class="banner-desc">圆环是秩序的形状，而断裂的圆环诉说着欲望的畸变</p>
+    </div>
+  </div>
+  <section class="site-section" aria-label="图腾纹样">
+    <p class="section-lead">每款图腾都对应一个族群或信仰体系，圆形构成呼应环世界核心符号；金色、岩棕、雾蓝、深紫等配色与对应角色卡色卡一致。</p>
+    <div class="totem-flex">
+      <figure class="card totem-card lightbox-item" data-desc="星轨、同心环与星芒指向天穹秩序与知识传承，是莱瑟瑞尔与星象祭司体系的象征。" data-keywords="图腾纹样 / 穹星精灵王庭 / 中世纪纹章 / 圆形构成">
+  <div class="card-img-wrap"><img class="card-img" src="assets/patterns/pattern-1.jpg" alt="穹星图腾"></div>
+  <figcaption><span>穹星图腾</span><small>穹星精灵王庭</small></figcaption>
+</figure>
+<figure class="card totem-card lightbox-item" data-desc="循环圆纹与地脉符号交织，代表大地生机、古林长老意志和伽伦德守护土地的誓约。" data-keywords="图腾纹样 / 大地精灵古林 / 中世纪纹章 / 圆形构成">
+  <div class="card-img-wrap"><img class="card-img" src="assets/patterns/pattern-2.jpg" alt="大地图腾"></div>
+  <figcaption><span>大地图腾</span><small>大地精灵古林</small></figcaption>
+</figure>
+<figure class="card totem-card lightbox-item" data-desc="旋云、风羽与流动的曲线象征季风、迁徙与自由，也是信使部族彼此辨认的符号。" data-keywords="图腾纹样 / 云空精灵部族 / 中世纪纹章 / 圆形构成">
+  <div class="card-img-wrap"><img class="card-img" src="assets/patterns/pattern-3.jpg" alt="云空图腾"></div>
+  <figcaption><span>云空图腾</span><small>云空精灵部族</small></figcaption>
+</figure>
+<figure class="card totem-card lightbox-item" data-desc="古朴圆环与对称潮纹呼应海洋、记忆与月亮周期，带有玛伦所代表的深海神秘气质。" data-keywords="图腾纹样 / 渊海精灵王庭 / 中世纪纹章 / 圆形构成">
+  <div class="card-img-wrap"><img class="card-img" src="assets/patterns/pattern-4.jpg" alt="渊海图腾"></div>
+  <figcaption><span>渊海图腾</span><small>渊海精灵王庭</small></figcaption>
+</figure>
+<figure class="card totem-card lightbox-item" data-desc="盾徽与开拓纹样承载家园防卫、商贸契约和人类诸邦的集体认同。" data-keywords="图腾纹样 / 奥图斯人类诸邦 / 中世纪纹章 / 圆形构成">
+  <div class="card-img-wrap"><img class="card-img" src="assets/patterns/pattern-5.jpg" alt="人类纹章"></div>
+  <figcaption><span>人类纹章</span><small>奥图斯人类诸邦</small></figcaption>
+</figure>
+<figure class="card totem-card lightbox-item" data-desc="火焰、菱形与古金色符号体现炉火、矿脉与氏族契约，是矮人镌刻誓言与器物的印记。" data-keywords="图腾纹样 / 凯尔杜尔矮人氏族 / 中世纪纹章 / 圆形构成">
+  <div class="card-img-wrap"><img class="card-img" src="assets/patterns/pattern-6.jpg" alt="矮人纹章"></div>
+  <figcaption><span>矮人纹章</span><small>凯尔杜尔矮人氏族</small></figcaption>
+</figure>
+<figure class="card totem-card lightbox-item" data-desc="在古朴圆环徽章中融入异化放射符号，表现力量被欲望扭曲后的精神图腾。" data-keywords="图腾纹样 / 埃瑟恩与蚀化部族 / 中世纪纹章 / 圆形构成">
+  <div class="card-img-wrap"><img class="card-img" src="assets/patterns/pattern-7.jpg" alt="蚀化图腾"></div>
+  <figcaption><span>蚀化图腾</span><small>埃瑟恩与蚀化部族</small></figcaption>
+</figure>
+    </div>
+    <details class="ornate-details">
+      <summary>展开查看七款图腾的配色与纹样变体</summary>
+      <div class="grid-4" style="margin-top:20px;">
+        <figure class="card lightbox-item" data-desc="穹星系纹章的早期配色与构图变体，用于比较圆盘结构与符号明度。" data-keywords="纹样变体 / 配色方案 / 穹星">
+  <img class="card-img" style="aspect-ratio:1/1;object-fit:cover" src="assets/patterns/pattern-alt-1.jpg" alt="穹星图腾变体">
+  <figcaption><span>穹星 · 纹样变体</span><small>配色与符号明度对照</small></figcaption>
+</figure>
+<figure class="card lightbox-item" data-desc="大地系纹章的早期配色与构图变体，用于比较圆盘结构与符号明度。" data-keywords="纹样变体 / 配色方案 / 大地">
+  <img class="card-img" style="aspect-ratio:1/1;object-fit:cover" src="assets/patterns/pattern-alt-2.jpg" alt="大地图腾变体">
+  <figcaption><span>大地 · 纹样变体</span><small>配色与符号明度对照</small></figcaption>
+</figure>
+<figure class="card lightbox-item" data-desc="云空系纹章的早期配色与构图变体，用于比较圆盘结构与符号明度。" data-keywords="纹样变体 / 配色方案 / 云空">
+  <img class="card-img" style="aspect-ratio:1/1;object-fit:cover" src="assets/patterns/pattern-alt-3.jpg" alt="云空图腾变体">
+  <figcaption><span>云空 · 纹样变体</span><small>配色与符号明度对照</small></figcaption>
+</figure>
+<figure class="card lightbox-item" data-desc="渊海系纹章的早期配色与构图变体，用于比较圆盘结构与符号明度。" data-keywords="纹样变体 / 配色方案 / 渊海">
+  <img class="card-img" style="aspect-ratio:1/1;object-fit:cover" src="assets/patterns/pattern-alt-4.jpg" alt="渊海图腾变体">
+  <figcaption><span>渊海 · 纹样变体</span><small>配色与符号明度对照</small></figcaption>
+</figure>
+<figure class="card lightbox-item" data-desc="人类系纹章的早期配色与构图变体，用于比较圆盘结构与符号明度。" data-keywords="纹样变体 / 配色方案 / 人类">
+  <img class="card-img" style="aspect-ratio:1/1;object-fit:cover" src="assets/patterns/pattern-alt-5.jpg" alt="人类图腾变体">
+  <figcaption><span>人类 · 纹样变体</span><small>配色与符号明度对照</small></figcaption>
+</figure>
+<figure class="card lightbox-item" data-desc="矮人系纹章的早期配色与构图变体，用于比较圆盘结构与符号明度。" data-keywords="纹样变体 / 配色方案 / 矮人">
+  <img class="card-img" style="aspect-ratio:1/1;object-fit:cover" src="assets/patterns/pattern-alt-6.jpg" alt="矮人图腾变体">
+  <figcaption><span>矮人 · 纹样变体</span><small>配色与符号明度对照</small></figcaption>
+</figure>
+<figure class="card lightbox-item" data-desc="蚀化系纹章的早期配色与构图变体，用于比较圆盘结构与符号明度。" data-keywords="纹样变体 / 配色方案 / 蚀化">
+  <img class="card-img" style="aspect-ratio:1/1;object-fit:cover" src="assets/patterns/pattern-alt-7.jpg" alt="蚀化图腾变体">
+  <figcaption><span>蚀化 · 纹样变体</span><small>配色与符号明度对照</small></figcaption>
+</figure>
+      </div>
+    </details>
+  </section>
+  </div>
+
+  <!-- 宣传视频 -->
+  <div class="section-anchor" id="video">
+  <div class="section-banner" id="bannerVideo" style="background-image:url('assets/video/banner.jpg');">
+    <div class="banner-inner">
+      <span class="banner-num">卷五 · 影像纪事</span>
+      <h2 class="banner-title">宣传视频</h2>
+      <p class="banner-desc">在油画厚涂的流动光影中，走入奥尔比斯的秩序与裂隙</p>
+    </div>
+  </div>
+  <section class="site-section" aria-label="宣传视频">
+    <div class="video-layout">
+      <div class="ornate-panel video-frame">
+        <video id="promoVideo" controls playsinline preload="metadata" poster="assets/video/promo-cover.jpg">
+          <source src="assets/video/promo.mp4" type="video/mp4">
+          您的浏览器暂不支持直接播放此视频，请升级浏览器后重试。
+        </video>
+        <div class="video-caption">
+          <span>《环世界 · 奥尔比斯》原创概念宣传片（约四十七秒）</span>
+          <span>已转为浏览器通用格式，可离线播放</span>
+        </div>
+      </div>
+      <aside class="ornate-panel timeline-panel">
+        <h4>角色声画时间轴</h4>
+        <p>点击右侧时间点跳转播放对应段落。角色详情页的声音按钮正是从下列对应片段截取的原始宣传片声音。</p>
+        <div class="timeline-list">
+          <button type="button" class="timeline-item" data-seek="6.1"><time>06秒</time><span>希兰段落｜古老的精灵，守着世界最初的光</span></button>
+          <button type="button" class="timeline-item" data-seek="11.1"><time>11秒</time><span>莱瑟瑞尔段落｜环脉之力，是万物的源泉</span></button>
+          <button type="button" class="timeline-item" data-seek="16.25"><time>16秒</time><span>艾兰段落｜人类在大地之上，筑造家园</span></button>
+          <button type="button" class="timeline-item" data-seek="21.9"><time>22秒</time><span>伽伦德段落｜各族拿起武器，守护疆土</span></button>
+          <button type="button" class="timeline-item" data-seek="25.8"><time>26秒</time><span>布罗林段落｜熔炉锻造坚甲，以御侵蚀</span></button>
+          <button type="button" class="timeline-item" data-seek="31.2"><time>31秒</time><span>玛伦段落｜深海之中，亦有守望者</span></button>
+          <button type="button" class="timeline-item" data-seek="35.85"><time>36秒</time><span>埃瑟恩段落｜环蚀阴影与虚空的低语</span></button>
+        </div>
+      </aside>
+    </div>
+  </section>
+  </div>
+</main>
+
+<section class="site-section" id="contact" aria-label="作者信息">
+  <div class="ornate-panel contact-panel">
+    <div>
+      <p class="eyebrow-label">作者与作品信息</p>
+      <h3>莫艺婷 · 环世界原创概念设计</h3>
+      <p>姓名：莫艺婷　｜　班级：新媒体艺术　｜　学号：202400604014</p>
+      <p>联系邮箱：<a href="mailto:3062166182@qq.com">3062166182@qq.com</a></p>
+      <p>视觉基调：油画厚涂 · 中世纪西幻 · 低魔剑与魔法 · 大地色系与环蚀冷紫微光</p>
+    </div>
+    <a class="btn" href="#top">返回卷首</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <strong>环世界 · 奥尔比斯</strong><br>
+  莫艺婷原创世界观与概念设计展示站　·　寰宇轮转，贪欲腐化
+</footer>
+
+<!-- 角色详情弹窗 -->
+<div class="modal" id="charModal" role="dialog" aria-modal="true" aria-labelledby="charModalName" aria-hidden="true">
+  <div class="modal-card">
+    <button type="button" class="close-btn" id="closeCharModal" aria-label="关闭角色详情">×</button>
+    <div class="char-modal-head">
+      <h3 id="charModalName">角色</h3>
+      <p id="charModalRole"></p>
+    </div>
+    <div class="char-modal-body" id="charModalBody">
+      <div class="char-main">
+        <div class="char-visual">
+          <div class="tab-row" id="charImageTabs"></div>
+          <div class="char-image-frame"><img id="charModalImg" alt="角色详情图片" title="点击放大图片"></div>
+          <blockquote class="char-slogan" id="charSlogan"></blockquote>
+          <div class="color-card" id="charColorCard">
+            <h4>角色色卡</h4>
+            <div class="char-color-list" id="charColors"></div>
+          </div>
+        </div>
+        <div class="char-info-side">
+          <div class="tab-row" id="charInfoTabs"></div>
+          <div class="char-info-panel" id="charInfoBody"></div>
+          <div class="voice-box" id="charVoiceWrap" hidden>
+            <strong>♪ 角色声音（宣传片原声）</strong>
+            <div>
+              <button type="button" class="btn btn-primary" id="charVoiceBtn" style="min-height:38px;padding:7px 16px;font-size:12px;">▶ 播放角色声音</button>
+              <a id="charAudioLink" href="#" target="_blank" rel="noopener" style="margin-left:10px;font-size:12px;">直接打开音频</a>
+            </div>
+            <div class="voice-caption" id="charVoiceNote"></div>
+          </div>
+          <details class="char-behind" id="charBehindWrap">
+            <summary>查看角色背后的设计思路</summary>
+            <p id="charBehind" style="color:#c8bba6;font-size:13px;line-height:1.8;"></p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- 通用高清灯箱 -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" aria-hidden="true">
+  <div class="lightbox-card">
+    <button type="button" class="close-btn" id="closeLightbox" aria-label="关闭图片预览">×</button>
+    <div class="lightbox-top"><h3 id="lightboxTitle">图片预览</h3></div>
+    <div class="lightbox-stage" id="lightboxStage"><img id="lightboxImg" alt="灯箱预览图片"></div>
+    <div class="lightbox-toolbar">
+      <div class="toolbar-group">
+        <button type="button" class="toolbar-btn" id="zoomOut">缩小</button>
+        <span class="zoom-readout" id="zoomReadout">100%</span>
+        <button type="button" class="toolbar-btn" id="zoomIn">放大</button>
+        <button type="button" class="toolbar-btn" id="zoomReset">适应窗口</button>
+      </div>
+      <div class="toolbar-group">
+        <a id="lightboxNewTab" href="#" target="_blank" rel="noopener">新窗口查看高清原图</a>
+      </div>
+    </div>
+    <div class="lightbox-info">
+      <p id="lightboxDesc"></p>
+      <div class="tag-list" id="lightboxTags"></div>
+      <details class="behind-details" id="lightboxBehindWrap">
+        <summary>图背后的思考过程</summary>
+        <p id="lightboxBehind"></p>
+      </details>
+    </div>
+  </div>
+</div>
+
+<!-- 界面设置抽屉 -->
+<aside class="settings-drawer" id="uiSettingsPanel" aria-label="界面自定义设置">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+    <h3 style="margin:0;">界面设置</h3>
+    <button type="button" class="tool-btn" id="closeSettingsBtn">关闭</button>
+  </div>
+  <p>可调节背景音乐音量、粒子与装饰效果；也可更换首页背景与各卷横幅，设置保存在本机浏览器中。</p>
+  <div class="setting-row"><span>网站强调色</span><input type="color" id="colorPrimary" value="#d1ac62"></div>
+  <div class="setting-row"><span>首页背景明度</span><input type="range" id="rangeBrightness" min="0.6" max="1.4" step="0.05" value="1"></div>
+  <div class="setting-row"><span>装饰花纹</span><input type="checkbox" id="toggleDeco" checked></div>
+  <div class="setting-row"><span>过渡动效</span><input type="checkbox" id="toggleMotion" checked></div>
+  <div class="setting-row"><span>鼠标与四周金色粒子</span><input type="checkbox" id="toggleParticles" checked></div>
+  <div class="setting-row"><span>导航角标图</span><input type="file" id="fileLogo" accept="image/*"></div>
+  <div class="setting-row"><span>首页背景图</span><input type="file" id="fileHero" accept="image/*"></div>
+  <div class="setting-row"><span>世界横幅</span><input type="file" id="fileBannerWorld" accept="image/*"></div>
+  <div class="setting-row"><span>场景横幅</span><input type="file" id="fileBannerScenes" accept="image/*"></div>
+  <div class="setting-row"><span>角色横幅</span><input type="file" id="fileBannerCharacters" accept="image/*"></div>
+  <div class="setting-row"><span>图腾横幅</span><input type="file" id="fileBannerTotems" accept="image/*"></div>
+  <div class="setting-row"><span>宣传片横幅</span><input type="file" id="fileBannerVideo" accept="image/*"></div>
+  <div class="settings-divider">♪ 背景音乐</div>
+  <div class="setting-row"><label for="toggleBgm">开启背景音乐</label><input type="checkbox" id="toggleBgm" checked></div>
+  <div class="setting-row bgm-volume-label"><label for="rangeBgmVolume">背景音乐音量</label><output id="bgmVolumeValue" for="rangeBgmVolume">35%</output></div>
+  <input type="range" id="rangeBgmVolume" min="0" max="100" step="1" value="35" aria-label="背景音乐音量大小">
+  <div class="bgm-status-line"><button type="button" class="tool-btn" id="bgmToggleBtn">暂停音乐</button><span id="bgmStatusText">点击页面任意处开启</span></div>
+  <p class="bgm-tip">浏览器安全规则限制自动播放：首次点击页面任意位置后音乐自动响起；拖动音量条会立即调整音量大小。</p>
+  <div class="setting-actions">
+    <button type="button" class="btn" id="resetSettingsBtn" style="min-height:36px;padding:6px 14px;font-size:12px;">恢复默认设置</button>
+  </div>
+  <div class="settings-status" id="settingsStatus" aria-live="polite"></div>
+</aside>
+
+<audio id="bgmAudio" src="assets/audio/bgm.mp3" loop preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>
